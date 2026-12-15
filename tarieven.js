@@ -29,8 +29,10 @@ const mapPricing = (() => {
         if (!examples || !rates.tiers) return;
 
         const ranges = document.querySelector("[data-ranges]");
+        const discounts = document.querySelector("[data-series-discounts]");
         examples.replaceChildren();
         ranges.replaceChildren();
+        discounts.replaceChildren();
         rates.tiers.forEach(({ min, discount }, index) => {
             const next = rates.tiers[index + 1];
             const range = next ? `${min}–${next.min - 1}` : `Vanaf ${min}`;
@@ -39,10 +41,14 @@ const mapPricing = (() => {
             ranges.append(item);
 
             if (!discount) return;
+            const price = money(packagePrice(rates, min));
+            const summary = document.createElement("li");
+            summary.append(`${min} animaties · ${discount}% korting`, document.createElement("br"), `Vanaf ${price}`);
+            discounts.append(summary);
             const card = document.querySelector("#package-example").content.cloneNode(true);
             card.querySelector("strong").textContent = min + " animaties";
             card.querySelector(".package-badge").textContent = discount + "% voordeel";
-            card.querySelector("b").textContent = money(packagePrice(rates, min));
+            card.querySelector("b").textContent = price;
             examples.append(card);
         });
     }

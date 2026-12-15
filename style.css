@@ -1887,21 +1887,32 @@ h3 {
     font-size: 17px;
 }
 
+/* Laat de werkelijke navigatiehoogte de positie van het keuzevlak bepalen. */
+body:has(.pricing-hero) .site-header {
+    position: sticky;
+}
+
+@media (min-width: 861px) and (max-width: 960px) {
+    body:has(.pricing-hero) .site-header {
+        padding-inline: 20px;
+        column-gap: 20px;
+    }
+
+    body:has(.pricing-hero) .nav-dropdown {
+        margin-left: 0;
+    }
+}
+
+.legal-page:has(> .pricing-hero) {
+    padding-top: 0;
+}
+
 .pricing-hero {
-    --pricing-hero-inline-padding: max(38px, calc((100vw - 1680px) / 2));
     position: relative;
     display: grid;
-    grid-template-areas:
-        "copy choice"
-        "actions choice";
-    grid-template-columns: minmax(420px, 0.82fr) minmax(680px, 1.18fr);
-    grid-template-rows: auto auto;
-    align-items: center;
-    column-gap: clamp(34px, 5vw, 92px);
-    row-gap: 0;
-    min-height: var(--subpage-hero-height);
-    padding: var(--subpage-hero-padding-top) var(--pricing-hero-inline-padding) var(--subpage-hero-padding-bottom);
-    color: #21135c;
+    grid-template-columns: minmax(0, 1fr);
+    place-items: center;
+    padding: var(--subpage-hero-padding-bottom) 38px;
     background-color: #f7f2ff;
     background-image: url("assets/Tarieven_hero_background.png");
     background-position: center bottom;
@@ -1910,92 +1921,17 @@ h3 {
     overflow: hidden;
 }
 
-.pricing-hero-copy,
-.pricing-choice {
-    position: relative;
-    z-index: 1;
-}
-
-.pricing-hero-copy {
-    grid-area: copy;
-    align-self: end;
-}
-
-.pricing-hero .section-label {
-    margin: 0 0 14px;
-    color: #6f57d8;
-}
-
 .pricing-hero h1 {
-    max-width: 610px;
-    margin: 0;
-    color: #21135c;
-    font-size: clamp(40px, 4.1vw, 58px);
-    line-height: 1.08;
-    letter-spacing: 0;
-}
-
-.pricing-hero-copy > p:last-of-type {
-    max-width: 520px;
-    margin: 16px 0 0;
-    color: rgba(33, 19, 92, 0.74);
-    font-size: clamp(15px, 1.35vw, 17px);
-    line-height: 1.56;
-}
-
-.pricing-hero-actions {
-    grid-area: actions;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 14px;
-    margin-top: 22px;
-    align-self: start;
-}
-
-.pricing-hero-button {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    min-height: 48px;
-    padding: 0 24px;
-    border-radius: 999px;
-    font-size: 15px;
-    font-weight: 700;
-    line-height: 1;
-    text-decoration: none;
-    transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease, background 180ms ease;
-}
-
-.pricing-hero-button:hover,
-.pricing-hero-button:focus-visible {
-    transform: translateY(-2px);
-}
-
-.pricing-hero-button-primary {
-    color: var(--white);
-    background: linear-gradient(135deg, #EF4C79 0%, #ea2f72 100%);
-    box-shadow: 0 16px 34px rgba(239, 76, 121, 0.24);
-}
-
-.pricing-hero-button-secondary {
-    border: 1.5px solid rgba(117, 97, 211, 0.52);
-    color: #5a45bc;
-    background: rgba(255, 255, 255, 0.66);
-}
-
-.pricing-hero-button-arrow {
-    width: 9px;
-    height: 9px;
-    border-top: 2px solid currentColor;
-    border-right: 2px solid currentColor;
-    transform: rotate(45deg);
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
 }
 
 .pricing-choice {
-    grid-area: choice;
-    align-self: center;
-    justify-self: end;
     width: min(100%, 820px);
     padding: 10px;
     border: 1px solid rgba(117, 97, 211, 0.12);
@@ -2818,6 +2754,14 @@ h3 {
 
 .pricing-content [hidden] {
     display: none !important;
+}
+
+.pricing-content .pricing-year-note {
+    margin: 0 auto 24px;
+    color: var(--violet);
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
 }
 
 .route-options {
@@ -3747,7 +3691,69 @@ h3 {
     display: none;
 }
 
-@media (min-width: 1620px) {
+@media (min-width: 1200px) {
+    /* Reserveer alleen de ruimte die buiten de kaarten nog ontbreekt. */
+    .pricing-cards:has(.series-panel) {
+        --series-panel-width: 280px;
+        --series-margin: max(0px, calc(50% - 50vw + 100px));
+        --series-open-margin: max(0px, calc(50% - 50vw + var(--series-panel-width) + 22px));
+        margin-inline: var(--series-margin);
+    }
+
+    .pricing-cards:has(.pricing-card-shell-map.is-series-open) {
+        margin-left: var(--series-open-margin);
+    }
+
+    .pricing-cards:has(.pricing-card-shell-mapx.is-series-open) {
+        margin-right: var(--series-open-margin);
+    }
+
+    .pricing-card-shell {
+        --series-panel-width: inherit;
+    }
+
+    .pricing-card-shell:not(.is-series-open) .series-panel-content {
+        visibility: hidden;
+    }
+
+    .series-panel .series-panel-content {
+        padding-inline: 16px;
+        overflow-y: auto;
+    }
+
+    .pricing-cards:has([data-series-discounts]:not([hidden])) .series-panel {
+        bottom: auto;
+        height: min(80%, 40rem);
+    }
+
+    .series-panel-content > p:not(.series-panel-note) {
+        margin-top: 0;
+        min-height: 7.75em;
+    }
+
+    .pricing-cards:has([data-series-discounts]:not([hidden])) .series-panel ul {
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    .pricing-cards:has([data-series-discounts]:not([hidden])) .series-panel-note {
+        margin-top: 0;
+        padding-top: 0;
+    }
+
+    .series-panel li {
+        padding-inline: 6px;
+        font-size: 14px;
+    }
+
+    .series-panel-map li {
+        color: #a62256;
+    }
+
+    .series-panel-mapx li {
+        color: #196172;
+    }
+
     .pricing-card-shell::after {
         display: grid;
     }
@@ -3873,14 +3879,14 @@ h3 {
     .series-panel-map .series-panel-content {
         width: calc(100% - var(--series-label-width));
         margin-left: var(--series-label-width);
-        padding: 22px 34px 24px 30px;
+        padding-block: 22px 24px;
         border-radius: 0 8px 8px 0;
     }
 
     .series-panel-mapx .series-panel-content {
         width: calc(100% - var(--series-label-width));
         margin-right: var(--series-label-width);
-        padding: 22px 30px 24px 34px;
+        padding-block: 22px 24px;
         border-radius: 8px 0 0 8px;
     }
 
@@ -4000,10 +4006,27 @@ h3 {
     }
 }
 
-@media (max-width: 1619px) {
+@media (min-width: 1200px) and (prefers-reduced-motion: no-preference) {
+    .pricing-cards:has(.series-panel) {
+        transition: margin 300ms cubic-bezier(0.4, 0, 0.2, 1);
+    }
+}
+
+@media (max-width: 1199px) {
     .series-tab,
     .series-panel {
         display: none;
+    }
+}
+
+@media (max-width: 1619px) {
+    .pricing-route:has(.series-mobile:not([hidden])) .series-panel,
+    .pricing-route:has(.series-mobile:not([hidden])) .pricing-card-shell::after {
+        display: none;
+    }
+
+    .pricing-route:has(.series-mobile:not([hidden])) .pricing-cards {
+        margin-inline: 0;
     }
 
     .series-mobile {
@@ -4100,7 +4123,7 @@ h3 {
 .package-section {
     border-top: 5px solid #EF4C79;
     background: linear-gradient(#fff5f8, white 75%);
-    font-family: "Reddit Sans", var(--font-body);
+    font-family: var(--font-body);
 }
 
 .package-section h2,
@@ -4186,10 +4209,6 @@ h3 {
 
 .custom-production .legal-list li + li {
     margin-top: 0;
-}
-
-.pricing-card-shell:has(.series-panel[hidden])::after {
-    display: none;
 }
 
 .legal-page [data-sponsor] span {
@@ -4417,7 +4436,6 @@ h3 {
 @media (prefers-reduced-motion: reduce) {
     .pricing-card-shell::after,
     .pricing-choice-icon,
-    .pricing-hero-button,
     .pricing-options-inner,
     .pricing-options summary::after,
     .pricing-route.is-active,
@@ -4780,37 +4798,6 @@ h3 {
         width: min(100%, clamp(400px, 46vw, 560px));
     }
 
-    .pricing-hero {
-        grid-template-areas:
-            "copy"
-            "choice"
-            "actions";
-        grid-template-columns: 1fr;
-        grid-template-rows: auto;
-        gap: clamp(20px, 3.5vw, 32px);
-        min-height: 0;
-        padding-top: var(--subpage-hero-padding-top);
-        padding-bottom: var(--subpage-hero-padding-bottom);
-    }
-
-    .pricing-hero h1 {
-        max-width: 760px;
-        font-size: clamp(38px, 5vw, 48px);
-    }
-
-    .pricing-hero-copy > p:last-of-type {
-        max-width: 720px;
-    }
-
-    .pricing-choice {
-        justify-self: stretch;
-        width: 100%;
-    }
-
-    .pricing-hero-actions {
-        margin-top: 0;
-    }
-
     .route-options {
         min-height: 190px;
     }
@@ -4842,29 +4829,7 @@ h3 {
 
 @media (max-width: 680px) {
     .pricing-hero {
-        --pricing-hero-inline-padding: clamp(22px, 6vw, 30px);
-        gap: 14px;
-        padding-top: 24px;
-        padding-bottom: 24px;
-    }
-
-    .pricing-hero h1 {
-        font-size: clamp(32px, 8.8vw, 38px);
-    }
-
-    .pricing-hero-copy > p:last-of-type {
-        margin-top: 12px;
-        font-size: 15px;
-        line-height: 1.52;
-    }
-
-    .pricing-hero-actions {
-        gap: 12px;
-    }
-
-    .pricing-hero-button {
-        width: 100%;
-        min-height: 46px;
+        padding: 24px clamp(22px, 6vw, 30px);
     }
 
     .pricing-choice {

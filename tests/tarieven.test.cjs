@@ -15,11 +15,31 @@ test("De lokale jaargrens in Amsterdam geldt ook voor bezoekers in een andere ti
     assert.equal(ratesAt(new Date("2027-07-01T12:00Z")), rates);
 });
 
+test("MAP Persoonlijk heeft eigen pakketprijzen per jaar", () => {
+    const old = ratesAt(new Date(start.getTime() - 1)).business;
+    assert.deepEqual([old.map, old.map3, old.map6], [999, 2850, 5500]);
+    const { map, map3, map6 } = rates.business;
+    assert.deepEqual([map, map3, map6], [1299, 3695, 6995]);
+});
+
+test("MAP-X gebruikt de juiste staffel en stijgt bij iedere extra animatie tot en met 100", () => {
+    let previous = 0;
+    for (let count = 1; count <= 100; count++) {
+        const discount = count < 3 ? 0 : count < 5 ? 5 : count < 10 ? 10 :
+            count < 15 ? 15 : count < 20 ? 18 : 20;
+        const total = packagePrice(rates, count);
+        assert.equal(total, 1599 * count * (100 - discount), `Onjuist totaal in centen bij ${count} animaties`);
+        assert.ok(total > previous, `Pakketprijs stijgt niet bij ${count} animaties`);
+        previous = total;
+    }
+});
+
 test("MAP-X rekent de korting over het totaal bij alle staffelgrenzen", () => {
     for (const [count, expected] of [
         [1, "€1.599"], [2, "€3.198"], [3, "€4.557,15"], [4, "€6.076,20"],
         [5, "€7.195,50"], [7, "€10.073,70"], [9, "€12.951,90"], [10, "€13.591,50"],
-        [14, "€19.028,10"], [15, "€19.188"], [19, "€24.304,80"], [20, "€23.985"], [21, "€25.184,25"]
+        [14, "€19.028,10"], [15, "€19.667,70"], [19, "€24.912,42"], [20, "€25.584"],
+        [21, "€26.863,20"], [100, "€127.920"]
     ]) assert.equal(money(packagePrice(rates, count)), expected, String(count));
 });
 

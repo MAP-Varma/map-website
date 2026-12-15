@@ -14,7 +14,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Reddit+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -59,11 +58,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <main class="legal-page">
         <p data-pricing-fallback>Kun je de tarieven niet zien? <a href="contact.html">Vraag de actuele tarieven aan.</a></p>
         <section class="pricing-hero" aria-labelledby="pricing-hero-title">
-            <div class="pricing-hero-copy">
-                <p class="section-label">Tarieven</p>
-                <h1 id="pricing-hero-title">Maak een keuze</h1>
-                <p>Of het nu gaat om je eigen verhaal, een sponsorplek of een animatie binnen een organisatie: kies de optie die nu past en bekijk alleen de tarieven die daarbij horen.</p>
-            </div>
+            <h1 id="pricing-hero-title">Tarieven</h1>
 
             <div class="pricing-choice" aria-label="Tarieven kiezen">
                 <div class="route-options pricing-hero-options" role="group" aria-label="Tarieven kiezen">
@@ -92,20 +87,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </button>
                 </div>
             </div>
-
-            <div class="pricing-hero-actions">
-                <a class="pricing-hero-button pricing-hero-button-primary" href="#tarieven-overzicht">
-                    <span>Bekijk tarieven</span>
-                    <span class="pricing-hero-button-arrow" aria-hidden="true"></span>
-                </a>
-                <a class="pricing-hero-button pricing-hero-button-secondary" href="contact.html">Stel een vraag</a>
-            </div>
         </section>
 
         <section class="legal-content pricing-content" id="tarieven-overzicht" aria-label="Tarieven">
-            <div class="pricing-intro" data-route-intro="business" hidden>
-                <p>Ik werk met één helder standaardtraject per product. Dat geeft genoeg ruimte voor een sterke animatie, zonder dat je hoeft te kiezen uit ingewikkelde pakketten. Heeft jouw verhaal, werkwijze of project meer nodig? Dan kun je het traject uitbreiden met aanvullende opties.</p>
-            </div>
+            <p class="pricing-year-note" data-legacy hidden>Vanaf 1 januari 2027 gelden nieuwe tarieven.</p>
 
             <div class="pricing-intro" data-route-intro="personal" hidden>
                 <p>Voor privégebruik is er één heldere route: een persoonlijke animatie waarin jouw verhaal wordt vertaald naar beeld, stem en muziek.</p>
@@ -144,19 +129,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <p class="pricing-note">MAP Compact vanaf <span data-business="compact"></span>, bij een korter verhaal met een eenvoudiger visuele uitwerking.</p>
                         </article>
 
-                        <aside data-legacy hidden class="series-panel series-panel-map" id="map-series-panel" aria-label="MAP pakketten">
-                            <button class="series-tab series-tab-map" type="button" aria-expanded="false" aria-controls="map-series-panel">
-                                <span>Pakket opties</span>
+                        <aside class="series-panel series-panel-map" aria-label="MAP pakketten">
+                            <button class="series-tab series-tab-map" type="button" aria-expanded="false" aria-controls="map-series-panel" aria-label="Pakketopties MAP Persoonlijk">
+                                <span>Pakketopties</span>
                             </button>
-                            <div class="series-panel-content">
-                                <h3>MAP pakketten</h3>
-                                <p>Voor organisaties of trajecten waarin meerdere persoonlijke animaties worden gemaakt.</p>
+                            <div class="series-panel-content" id="map-series-panel">
+                                <h3>MAP-pakketten</h3>
+                                <p>Voor organisaties die meerdere persoonlijke verhalen willen laten zien. Ieder verhaal krijgt een eigen animatie.</p>
                                 <ul>
-                                    <li>3 MAP-animaties vanaf <span data-business="map3"></span></li>
-                                    <li>6 MAP-animaties vanaf <span data-business="map6"></span></li>
-                                    <li>Doorlopend traject op aanvraag</li>
+                                    <li>3 animaties<br>Vanaf <span data-business="map3" data-amount-only></span></li>
+                                    <li>6 animaties<br>Vanaf <span data-business="map6" data-amount-only></span></li>
+                                    <li>Doorlopend traject<br>Op aanvraag</li>
                                 </ul>
-                                <p class="series-panel-note">Reeksen stemmen we altijd vooraf af op inhoud, planning en gewenste mate van maatwerk.</p>
+                                <p class="series-panel-note">Alle prijzen zijn excl. btw. We stemmen de inhoud en planning vooraf samen af.</p>
                             </div>
                         </aside>
                     </div>
@@ -189,19 +174,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <p class="pricing-note">MAP-X Compact vanaf <span data-business="compactX"></span>, bijvoorbeeld bij een korte uitleganimatie met beperkte afstemming.</p>
                         </article>
 
-                        <aside data-legacy hidden class="series-panel series-panel-mapx" id="mapx-series-panel" aria-label="MAP-X pakketten">
-                            <button class="series-tab series-tab-mapx" type="button" aria-expanded="false" aria-controls="mapx-series-panel">
-                                <span>Pakket opties</span>
+                        <aside class="series-panel series-panel-mapx" aria-label="MAP-X pakketten">
+                            <button class="series-tab series-tab-mapx" type="button" aria-expanded="false" aria-controls="mapx-series-panel" aria-label="Pakketopties MAP-X">
+                                <span>Pakketopties</span>
                             </button>
-                            <div class="series-panel-content">
-                                <h3>MAP-X pakketten</h3>
-                                <p>Voor meerdere uitleganimaties rond werkwijzen, diensten, methodieken, projecten of boodschappen.</p>
-                                <ul>
+                            <div class="series-panel-content" id="mapx-series-panel">
+                                <h3>MAP-X-pakketten</h3>
+                                <p data-legacy hidden>Voor meerdere uitleganimaties rond werkwijzen, diensten, methodieken, projecten of boodschappen.</p>
+                                <ul data-legacy hidden>
                                     <li>3 MAP-X-animaties vanaf <span data-business="mapX3"></span></li>
                                     <li>6 MAP-X-animaties vanaf <span data-business="mapX6"></span></li>
                                     <li>Doorlopend traject op aanvraag</li>
                                 </ul>
-                                <p class="series-panel-note">Bij MAP-X hangt de prijs af van inhoud, doelgroep, huisstijl en hoeveelheid afstemming.</p>
+                                <p class="series-panel-note" data-legacy hidden>Bij MAP-X hangt de prijs af van inhoud, doelgroep, huisstijl en hoeveelheid afstemming.</p>
+                                <p data-standard hidden>Voor een serie uitleganimaties. Als ik personages en omgevingen kan hergebruiken, krijg je korting.</p>
+                                <ul data-standard data-series-discounts hidden></ul>
+                                <p class="series-panel-note" data-standard hidden>Alle prijzen zijn excl. btw. Bekijk de staffels en voorwaarden onder de prijskaarten.</p>
                             </div>
                         </aside>
                     </div>
@@ -224,9 +212,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <details>
                         <summary>Alle staffels en voorwaarden voor MAP-X</summary>
                         <ul class="package-ranges" data-ranges></ul>
-                        <p>Het voordeel geldt alleen voor de standaardproductie van een samenhangende serie MAP-X-animaties binnen één opdracht. Hergebruik van ontwikkelde onderdelen moet mogelijk zijn.</p>
-                        <p>Aanvullend maatwerk, externe kosten, ontwikkelkosten en aanvullende gebruiksrechten vallen buiten de korting. Kortingen zijn niet automatisch stapelbaar. We leggen de uiteindelijke prijs vast in de offerte.</p>
-                        <p>Deze staffels gelden niet voor MAP Persoonlijk, compacte producties, particuliere aanvragen of sponsorplekken.</p>
+                        <p>De korting geldt alleen voor het standaardtarief van MAP-X. Kortingen combineren kan in overleg.</p>
                     </details>
                     <a class="pricing-cta" href="contact.html">Bespreek jouw project</a>
                 </section>
@@ -499,7 +485,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         const pricingOptionsSummary = pricingOptions?.querySelector("summary");
         const pricingOptionsInner = pricingOptions?.querySelector(".pricing-options-inner");
         const desktopPricingQuery = window.matchMedia("(min-width: 861px)");
-        const desktopSeriesQuery = window.matchMedia("(min-width: 1620px)");
+        const desktopSeriesQuery = window.matchMedia("(min-width: 1200px)");
         const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
         const seriesToggles = document.querySelectorAll(".series-tab");
         const routeOptions = document.querySelectorAll("[data-route-option]");
