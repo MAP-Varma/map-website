@@ -14,6 +14,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Reddit+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -56,6 +57,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </header>
 
     <main class="legal-page">
+        <p data-pricing-fallback>Kun je de tarieven niet zien? <a href="contact.html">Vraag de actuele tarieven aan.</a></p>
         <section class="pricing-hero" aria-labelledby="pricing-hero-title">
             <div class="pricing-hero-copy">
                 <p class="section-label">Tarieven</p>
@@ -120,7 +122,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <div class="pricing-card-header">
                                 <p class="pricing-eyebrow">MAP</p>
                                 <h2>Persoonlijke animatie</h2>
-                                <p class="pricing-price">€999 excl. btw</p>
+                                <p class="pricing-price" data-business="map"></p>
                             </div>
 
                             <p>Voor een persoonlijk verhaal dat zichtbaar, hoorbaar en voelbaar mag worden.</p>
@@ -139,10 +141,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <li>Aandacht voor storytelling, ritme, sfeer en herkenning</li>
                             </ul>
 
-                            <p class="pricing-note">Compacte versie mogelijk vanaf €799 excl. btw, bij een korter verhaal met een eenvoudiger visuele uitwerking.</p>
+                            <p class="pricing-note">MAP Compact vanaf <span data-business="compact"></span>, bij een korter verhaal met een eenvoudiger visuele uitwerking.</p>
                         </article>
 
-                        <aside class="series-panel series-panel-map" id="map-series-panel" aria-label="MAP pakketten">
+                        <aside data-legacy hidden class="series-panel series-panel-map" id="map-series-panel" aria-label="MAP pakketten">
                             <button class="series-tab series-tab-map" type="button" aria-expanded="false" aria-controls="map-series-panel">
                                 <span>Pakket opties</span>
                             </button>
@@ -150,8 +152,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <h3>MAP pakketten</h3>
                                 <p>Voor organisaties of trajecten waarin meerdere persoonlijke animaties worden gemaakt.</p>
                                 <ul>
-                                    <li>3 MAP-animaties vanaf €2.850 excl. btw</li>
-                                    <li>6 MAP-animaties vanaf €5.500 excl. btw</li>
+                                    <li>3 MAP-animaties vanaf <span data-business="map3"></span></li>
+                                    <li>6 MAP-animaties vanaf <span data-business="map6"></span></li>
                                     <li>Doorlopend traject op aanvraag</li>
                                 </ul>
                                 <p class="series-panel-note">Reeksen stemmen we altijd vooraf af op inhoud, planning en gewenste mate van maatwerk.</p>
@@ -162,9 +164,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <div class="pricing-card-shell pricing-card-shell-mapx">
                         <article class="pricing-card pricing-card-mapx">
                             <div class="pricing-card-header">
-                                <p class="pricing-eyebrow">MAP-X</p>
+                                <p class="pricing-eyebrow">MAP-X<span data-standard hidden> · Standaard</span></p>
                                 <h2>Uitleganimatie</h2>
-                                <p class="pricing-price">€1250 excl. btw</p>
+                                <p class="pricing-price" data-business="mapX"></p>
                             </div>
 
                             <p>Voor organisaties, praktijken en professionals die een werkwijze, dienst, methode, project of boodschap helder willen uitleggen.</p>
@@ -172,21 +174,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <h3>Inbegrepen:</h3>
                             <ul class="legal-list pricing-list">
                                 <li>Briefing of intake van ongeveer 1 uur</li>
-                                <li>Script op maat</li>
+                                <li>Script op maat op basis van de aangeleverde informatie</li>
                                 <li>Animatie van ongeveer 2 tot 3 minuten, afhankelijk van doel en inhoud</li>
                                 <li>2 unieke plekken, scènes of situaties rond jouw boodschap</li>
                                 <li>1 uniek personage of herkenbare rol</li>
-                                <li>Eigen voice-over of AI voice-over</li>
+                                <li>Eigen voice-over of AI-voice-over</li>
                                 <li>2 muziekopties om samen uit te kiezen</li>
                                 <li>1 revisieronde</li>
                                 <li>Afstemming op doel, doelgroep en gebruik</li>
-                                <li>Aandacht voor storytelling, helderheid en impact</li>
+                                <li data-legacy hidden>Aandacht voor storytelling, helderheid en impact</li>
+                                <li data-standard hidden>Montage, geluidseffecten en definitieve oplevering</li>
                             </ul>
 
-                            <p class="pricing-note">Compacte versie mogelijk vanaf €999 excl. btw, bijvoorbeeld bij een korte uitleganimatie met beperkte afstemming.</p>
+                            <p class="pricing-note">MAP-X Compact vanaf <span data-business="compactX"></span>, bijvoorbeeld bij een korte uitleganimatie met beperkte afstemming.</p>
                         </article>
 
-                        <aside class="series-panel series-panel-mapx" id="mapx-series-panel" aria-label="MAP-X pakketten">
+                        <aside data-legacy hidden class="series-panel series-panel-mapx" id="mapx-series-panel" aria-label="MAP-X pakketten">
                             <button class="series-tab series-tab-mapx" type="button" aria-expanded="false" aria-controls="mapx-series-panel">
                                 <span>Pakket opties</span>
                             </button>
@@ -194,8 +197,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <h3>MAP-X pakketten</h3>
                                 <p>Voor meerdere uitleganimaties rond werkwijzen, diensten, methodieken, projecten of boodschappen.</p>
                                 <ul>
-                                    <li>3 MAP-X animaties vanaf €3.500 excl. btw</li>
-                                    <li>6 MAP-X animaties vanaf €6.750 excl. btw</li>
+                                    <li>3 MAP-X-animaties vanaf <span data-business="mapX3"></span></li>
+                                    <li>6 MAP-X-animaties vanaf <span data-business="mapX6"></span></li>
                                     <li>Doorlopend traject op aanvraag</li>
                                 </ul>
                                 <p class="series-panel-note">Bij MAP-X hangt de prijs af van inhoud, doelgroep, huisstijl en hoeveelheid afstemming.</p>
@@ -204,15 +207,69 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </div>
                 </div>
 
-                <details class="series-mobile">
+                <section class="package-section" data-standard hidden aria-labelledby="packages-heading">
+                    <p class="package-label">MAP-X · Serie uitleganimaties</p>
+                    <h2 id="packages-heading">Meerdere animaties nodig?</h2>
+                    <p>Werk je aan een serie animaties of een groter project? Door personages, omgevingen en andere onderdelen opnieuw te gebruiken, kan ik efficiënter werken. Dat voordeel deel ik graag met je.</p>
+                    <p class="package-basis">Het voordeel is berekend over <span data-business="mapX" data-amount-only></span> per standaardanimatie. Alle pakketprijzen zijn exclusief btw.</p>
+                    <template id="package-example">
+                        <li>
+                            <strong></strong>
+                            <span class="package-badge"></span>
+                            <span class="package-total">Vanaf <b></b></span>
+                        </li>
+                    </template>
+                    <ul class="package-grid" data-examples aria-label="Voorbeeldpakketten MAP-X"></ul>
+                    <p>De pakketprijzen zijn vanafprijzen voor een samenhangende serie animaties binnen één opdracht. De uiteindelijke prijs hangt af van de inhoud, de complexiteit en het benodigde maatwerk. Vooraf ontvang je een duidelijke offerte die aansluit bij jouw project.</p>
+                    <details>
+                        <summary>Alle staffels en voorwaarden voor MAP-X</summary>
+                        <ul class="package-ranges" data-ranges></ul>
+                        <p>Het voordeel geldt alleen voor de standaardproductie van een samenhangende serie MAP-X-animaties binnen één opdracht. Hergebruik van ontwikkelde onderdelen moet mogelijk zijn.</p>
+                        <p>Aanvullend maatwerk, externe kosten, ontwikkelkosten en aanvullende gebruiksrechten vallen buiten de korting. Kortingen zijn niet automatisch stapelbaar. We leggen de uiteindelijke prijs vast in de offerte.</p>
+                        <p>Deze staffels gelden niet voor MAP Persoonlijk, compacte producties, particuliere aanvragen of sponsorplekken.</p>
+                    </details>
+                    <a class="pricing-cta" href="contact.html">Bespreek jouw project</a>
+                </section>
+
+                <details class="map-personal-series" data-standard hidden>
+                    <summary>Pakketten voor MAP Persoonlijk</summary>
+                    <ul>
+                        <li>3 MAP-animaties vanaf <span data-business="map3"></span></li>
+                        <li>6 MAP-animaties vanaf <span data-business="map6"></span></li>
+                        <li>Doorlopend traject op aanvraag</li>
+                    </ul>
+                </details>
+
+                <section class="custom-production" data-standard hidden aria-labelledby="custom-heading">
+                    <h2 id="custom-heading">Heb je meer maatwerk nodig?</h2>
+                    <p>Sommige verhalen en projecten vragen om een uitgebreidere voorbereiding of een specifieke visuele uitwerking. Denk aan een herkenbare omgeving, een eigen visuele stijl of een reeks animaties die inhoudelijk op elkaar aansluiten. Samen bekijken we wat jouw project nodig heeft.</p>
+                    <p>Je betaalt alleen voor werk dat verder gaat dan de standaardproductie. Wat al is inbegrepen, breng ik niet opnieuw in rekening.</p>
+                    <ul class="legal-list">
+                        <li>Uitgebreide briefing en documentanalyse</li>
+                        <li>Inhoudelijke werksessies en co-creatie</li>
+                        <li>Uitgebreide script- en storyboardontwikkeling</li>
+                        <li>Afzonderlijke bespreek- en goedkeuringsmomenten</li>
+                        <li>Ontwikkeling van een eigen visuele stijl</li>
+                        <li>Specifieke illustraties en herkenbare voorwerpen</li>
+                        <li>Ontwikkeling van herbruikbare personages en omgevingen</li>
+                        <li>Eenmalige creatieve en technische ontwikkelkosten</li>
+                        <li>Uitgebreid sounddesign</li>
+                        <li>Extra revisierondes</li>
+                        <li>Aanvullende commerciële gebruiksrechten</li>
+                        <li>Professionele stemacteurs</li>
+                    </ul>
+                    <p>De kosten voor aanvullend maatwerk worden vooraf besproken en opgenomen in de offerte. Zo weet je precies waar je aan toe bent.</p>
+                </section>
+
+                <details data-legacy hidden class="series-mobile">
                     <summary>Meerdere animaties nodig?</summary>
                     <div class="series-mobile-grid">
                         <article class="series-mobile-card series-mobile-card-map">
                             <h3>MAP pakketten</h3>
                             <p>Voor organisaties of trajecten waarin meerdere persoonlijke animaties worden gemaakt.</p>
                             <ul>
-                                <li>3 MAP-animaties vanaf €2.850 excl. btw</li>
-                                <li>6 MAP-animaties vanaf €5.500 excl. btw</li>
+                                <li>3 MAP-animaties vanaf <span data-business="map3"></span></li>
+                                <li>6 MAP-animaties vanaf <span data-business="map6"></span></li>
                                 <li>Doorlopend traject op aanvraag</li>
                             </ul>
                             <p>Reeksen stemmen we altijd vooraf af op inhoud, planning en gewenste mate van maatwerk.</p>
@@ -222,8 +279,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <h3>MAP-X pakketten</h3>
                             <p>Voor meerdere uitleganimaties rond werkwijzen, diensten, methodieken, projecten of boodschappen.</p>
                             <ul>
-                                <li>3 MAP-X animaties vanaf €3.500 excl. btw</li>
-                                <li>6 MAP-X animaties vanaf €6.750 excl. btw</li>
+                                <li>3 MAP-X-animaties vanaf <span data-business="mapX3"></span></li>
+                                <li>6 MAP-X-animaties vanaf <span data-business="mapX6"></span></li>
                                 <li>Doorlopend traject op aanvraag</li>
                             </ul>
                             <p>Bij MAP-X hangt de prijs af van inhoud, doelgroep, huisstijl en hoeveelheid afstemming.</p>
@@ -240,7 +297,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <div class="pricing-card-header">
                                 <p class="pricing-eyebrow">MAP Persoonlijk</p>
                                 <h2>Persoonlijke animatie</h2>
-                                <p class="pricing-price">€449 incl. btw</p>
+                                <p class="pricing-price" data-private></p>
                             </div>
 
                             <p>Voor wie zelf een persoonlijke animatie wil laten maken. Een persoonlijk verhaal in beeld, stem en muziek, bedoeld voor privégebruik en vrijwillig delen met mensen die belangrijk voor je zijn.</p>
@@ -277,9 +334,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <article class="sponsor-card">
                         <div class="sponsor-card-header">
                             <h3>Open sponsorplek anoniem</h3>
-                            <p class="sponsor-price">
-                                <span>€371 excl. btw</span>
-                                <span class="sponsor-price-including">€449 incl. btw</span>
+                            <p class="sponsor-price" data-sponsor="anonymous">
+                                <span data-net></span>
+                                <span class="sponsor-price-including" data-gross></span>
                             </p>
                         </div>
                         <p>Je maakt een open MAP-plek mogelijk. Je kiest geen deelnemer, geen doelgroep en krijgt geen inhoudelijke invloed of informatie over het verhaal.</p>
@@ -288,9 +345,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <article class="sponsor-card">
                         <div class="sponsor-card-header">
                             <h3>Open sponsorplek met naamvermelding</h3>
-                            <p class="sponsor-price">
-                                <span>€412 excl. btw</span>
-                                <span class="sponsor-price-including">€499 incl. btw</span>
+                            <p class="sponsor-price" data-sponsor="named">
+                                <span data-net></span>
+                                <span class="sponsor-price-including" data-gross></span>
                             </p>
                         </div>
                         <p>Je maakt een open MAP-plek mogelijk en wordt vermeld als sponsor op onze website. Je krijgt geen inhoudelijke invloed of informatie over het verhaal.</p>
@@ -299,9 +356,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <article class="sponsor-card sponsor-card-targeted">
                         <div class="sponsor-card-header">
                             <h3>Gerichte sponsorplek</h3>
-                            <p class="sponsor-price">
-                                <span>€599 excl. btw</span>
-                                <span class="sponsor-price-including">€725 incl. btw</span>
+                            <p class="sponsor-price" data-sponsor="targeted">
+                                <span data-net></span>
+                                <span class="sponsor-price-including" data-gross></span>
                             </p>
                         </div>
                         <p>Je maakt een MAP-plek mogelijk binnen een specifieke doelgroep. Je kiest zelf de doelgroep uit. Je kiest geen specifieke deelnemer en krijgt geen inhoudelijke invloed of informatie over het verhaal.</p>
@@ -328,117 +385,112 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <div role="columnheader">Prijs</div>
                         </div>
 
-                        <div class="pricing-options-row" data-personal-only hidden role="row">
+                        <div class="pricing-options-row" data-option="scene" hidden role="row">
                             <div role="cell" data-label="Aanvullende optie">Extra unieke plek of scène</div>
-                            <div role="cell" data-label="Wat betekent dit?">Een speciaal gemaakte plek, achtergrond of scène die herkenbaar is voor jouw verhaal. Denk aan een woonkamer, werkplek, praktijkruimte, kantoor, teamsetting, processtap of symbolische omgeving.</div>
-                            <div role="cell" data-label="Prijs">+ €150 excl. btw</div>
+                            <div role="cell" data-label="Wat betekent dit?">Een extra omgeving of scène naast de twee die al zijn inbegrepen, bijvoorbeeld een herkenbare werkplek of woonkamer.</div>
+                            <div role="cell" data-label="Prijs"></div>
                         </div>
 
-                        <div class="pricing-options-row" data-personal-only hidden role="row">
+                        <div class="pricing-options-row" data-option="character" hidden role="row">
                             <div role="cell" data-label="Aanvullende optie">Extra uniek personage</div>
-                            <div role="cell" data-label="Wat betekent dit?">Een extra personage dat is geïnspireerd op een echt persoon of een herkenbare rol. Denk aan een cliënt, begeleider, collega, familielid, klant, behandelaar of teamlid. Eén uniek personage is standaard inbegrepen.</div>
-                            <div role="cell" data-label="Prijs">+ €125 excl. btw</div>
+                            <div role="cell" data-label="Wat betekent dit?">Een extra persoon of herkenbare rol naast het personage dat standaard is inbegrepen.</div>
+                            <div role="cell" data-label="Prijs"></div>
                         </div>
 
-                        <div class="pricing-options-row" data-personal-only hidden role="row">
+                        <div class="pricing-options-row" data-option="minute" hidden role="row">
                             <div role="cell" data-label="Aanvullende optie">Extra minuut animatie</div>
-                            <div role="cell" data-label="Wat betekent dit?">Voor animaties die meer ruimte nodig hebben dan de standaardduur. Dit is inclusief extra montage, timing, scènes en afwerking.</div>
-                            <div role="cell" data-label="Prijs">+ €250 excl. btw</div>
+                            <div role="cell" data-label="Wat betekent dit?">Extra tijd boven op de standaardduur, inclusief montage, timing en afwerking.</div>
+                            <div role="cell" data-label="Prijs"></div>
                         </div>
 
-                        <div class="pricing-options-row" data-personal-only hidden role="row">
+                        <div class="pricing-options-row" data-option="music" hidden role="row">
                             <div role="cell" data-label="Aanvullende optie">Extra muziekoptie</div>
-                            <div role="cell" data-label="Wat betekent dit?">Een extra muziekkeuze vooraf, inclusief het verwerken van het gekozen muziekstuk in de animatie.</div>
-                            <div role="cell" data-label="Prijs">+ €75 excl. btw</div>
+                            <div role="cell" data-label="Wat betekent dit?">Een extra muziekkeuze naast de twee standaardopties, inclusief het verwerken van de gekozen muziek.</div>
+                            <div role="cell" data-label="Prijs"></div>
                         </div>
 
-                        <div class="pricing-options-row" data-personal-only hidden role="row">
+                        <div class="pricing-options-row" data-option="switchMusic" hidden role="row">
                             <div role="cell" data-label="Aanvullende optie">Muziekwissel tijdens revisieronde</div>
-                            <div role="cell" data-label="Wat betekent dit?">Wil je na feedback wisselen van muziek? Dan geldt dit tarief per nieuw muziekstuk, inclusief het verwerken ervan in de animatie.</div>
-                            <div role="cell" data-label="Prijs">+ €125 excl. btw</div>
+                            <div role="cell" data-label="Wat betekent dit?">Een ander muziekstuk kiezen en laten verwerken tijdens de revisieronde. De prijs geldt per nieuw muziekstuk.</div>
+                            <div role="cell" data-label="Prijs"></div>
                         </div>
 
-                        <div class="pricing-options-row" data-personal-only hidden role="row">
-                            <div role="cell" data-label="Aanvullende optie">Voice-over door voiceacteur</div>
-                            <div role="cell" data-label="Wat betekent dit?">Naast een eigen voice-over of AI voice-over kan er optioneel een professionele voiceacteur worden ingezet. De meerprijs hangt af van de stem, lengte en gebruiksrechten.</div>
-                            <div role="cell" data-label="Prijs">meerprijs in overleg</div>
-                        </div>
-
-                        <div class="pricing-options-row" data-personal-only hidden role="row">
+                        <div class="pricing-options-row" data-option="revision" hidden role="row">
                             <div role="cell" data-label="Aanvullende optie">Extra revisieronde</div>
-                            <div role="cell" data-label="Wat betekent dit?">Een extra ronde om feedback te verwerken nadat de inbegrepen revisieronde is afgerond.</div>
-                            <div role="cell" data-label="Prijs">+ €125 excl. btw</div>
+                            <div role="cell" data-label="Wat betekent dit?">Een extra feedbackronde na de inbegrepen revisieronde.</div>
+                            <div role="cell" data-label="Prijs"></div>
                         </div>
 
-                        <div class="pricing-options-row" data-personal-only hidden role="row">
-                            <div role="cell" data-label="Aanvullende optie">Extra intake, overleg of afstemmoment</div>
-                            <div role="cell" data-label="Wat betekent dit?">Voor extra verdieping, voorbereiding of overleg, bijvoorbeeld een extra gesprek of afstemming met meerdere betrokkenen.</div>
-                            <div role="cell" data-label="Prijs">+ €95 excl. btw</div>
+                        <div class="pricing-options-row" data-option="meeting" hidden role="row">
+                            <div role="cell" data-label="Aanvullende optie">Extra intake of afstemmoment</div>
+                            <div role="cell" data-label="Wat betekent dit?">Een aanvullend gesprek voor verdieping of overleg met extra betrokkenen.<span data-legacy hidden> Voor zakelijke aanvragen geldt maximaal 60 minuten.</span></div>
+                            <div role="cell" data-label="Prijs"></div>
                         </div>
 
-                        <div class="pricing-options-row" data-business-only hidden role="row">
-                            <div role="cell" data-label="Aanvullende optie">Extra unieke plek of scène</div>
-                            <div role="cell" data-label="Wat betekent dit?">Een speciaal gemaakte plek, achtergrond of scène die herkenbaar is voor het verhaal, de werkwijze of het project. Denk aan een woonkamer, werkplek, praktijkruimte, kantoor, teamsetting, processtap of symbolische omgeving.</div>
-                            <div role="cell" data-label="Prijs">vanaf + €150 excl. btw</div>
+                        <div class="pricing-options-row" data-option="hourly" hidden role="row">
+                            <div role="cell" data-label="Aanvullende optie">Aanvullende werkzaamheden</div>
+                            <div role="cell" data-label="Wat betekent dit?">Het algemene uurtarief voor vooraf afgesproken extra werk waarvoor geen vaste optie geldt.</div>
+                            <div role="cell" data-label="Prijs"></div>
                         </div>
 
-                        <div class="pricing-options-row" data-business-only hidden role="row">
-                            <div role="cell" data-label="Aanvullende optie">Extra uniek personage</div>
-                            <div role="cell" data-label="Wat betekent dit?">Een extra personage dat is geïnspireerd op een echt persoon of een herkenbare rol. Denk aan een cliënt, begeleider, collega, familielid, klant, behandelaar of teamlid. Eén uniek personage is standaard inbegrepen.</div>
-                            <div role="cell" data-label="Prijs">vanaf + €125 excl. btw</div>
+                        <div class="pricing-options-row" data-option="voice" hidden role="row">
+                            <div role="cell" data-label="Aanvullende optie">Professionele voice-over</div>
+                            <div role="cell" data-label="Wat betekent dit?">Een professionele stemacteur in plaats van een eigen voice-over of AI-voice-over.</div>
+                            <div role="cell" data-label="Prijs"></div>
                         </div>
 
-                        <div class="pricing-options-row" data-business-only hidden role="row">
-                            <div role="cell" data-label="Aanvullende optie">Extra minuut animatie</div>
-                            <div role="cell" data-label="Wat betekent dit?">Voor animaties die meer ruimte nodig hebben dan de standaardduur. Dit is inclusief extra montage, timing, scènes en afwerking.</div>
-                            <div role="cell" data-label="Prijs">vanaf + €250 excl. btw</div>
-                        </div>
-
-                        <div class="pricing-options-row" data-business-only hidden role="row">
-                            <div role="cell" data-label="Aanvullende optie">Extra muziekoptie</div>
-                            <div role="cell" data-label="Wat betekent dit?">Een extra muziekkeuze vooraf, inclusief het verwerken van het gekozen muziekstuk in de animatie.</div>
-                            <div role="cell" data-label="Prijs">+ €75 excl. btw</div>
-                        </div>
-
-                        <div class="pricing-options-row" data-business-only hidden role="row">
-                            <div role="cell" data-label="Aanvullende optie">Muziekwissel tijdens revisieronde</div>
-                            <div role="cell" data-label="Wat betekent dit?">Wil je na feedback wisselen van muziek? Dan geldt dit tarief per nieuw muziekstuk, inclusief het verwerken ervan in de animatie.</div>
-                            <div role="cell" data-label="Prijs">+ €125 excl. btw</div>
-                        </div>
-
-                        <div class="pricing-options-row" data-business-only hidden role="row">
-                            <div role="cell" data-label="Aanvullende optie">Voice-over door voiceacteur</div>
-                            <div role="cell" data-label="Wat betekent dit?">Naast een eigen voice-over of AI voice-over kan er optioneel een professionele voiceacteur worden ingezet. De meerprijs hangt af van de stem, lengte en gebruiksrechten.</div>
-                            <div role="cell" data-label="Prijs">meerprijs in overleg</div>
-                        </div>
-
-                        <div class="pricing-options-row" data-business-only hidden role="row">
-                            <div role="cell" data-label="Aanvullende optie">Extra revisieronde</div>
-                            <div role="cell" data-label="Wat betekent dit?">Een extra ronde om feedback te verwerken nadat de inbegrepen revisieronde is afgerond.</div>
-                            <div role="cell" data-label="Prijs">+ €150 excl. btw</div>
-                        </div>
-
-                        <div class="pricing-options-row" data-business-only hidden role="row">
-                            <div role="cell" data-label="Aanvullende optie">Extra intake, overleg of afstemmoment</div>
-                            <div role="cell" data-label="Wat betekent dit?">Voor extra verdieping, voorbereiding of overleg van maximaal 60 minuten, bijvoorbeeld een extra gesprek, projectafstemming of overleg met meerdere betrokkenen.</div>
-                            <div role="cell" data-label="Prijs">+ €150 excl. btw</div>
-                        </div>
-
-                        <div class="pricing-options-row" data-business-only hidden role="row">
+                        <div class="pricing-options-row" data-option="branding" hidden role="row">
                             <div role="cell" data-label="Aanvullende optie">Huisstijl verwerken</div>
                             <div role="cell" data-label="Wat betekent dit?">Denk aan kleuren, logo, tone of voice, organisatiestijl of bestaande communicatiemiddelen.</div>
-                            <div role="cell" data-label="Prijs">vanaf + €250 excl. btw</div>
+                            <div role="cell" data-label="Prijs"></div>
                         </div>
 
+                        <div class="pricing-options-row" data-option="rush" hidden role="row">
+                            <div role="cell" data-label="Aanvullende optie">Spoedopdracht</div>
+                            <div role="cell" data-label="Wat betekent dit?">Een versnelde planning, afhankelijk van beschikbaarheid.</div>
+                            <div role="cell" data-label="Prijs"></div>
+                        </div>
+
+                        <div class="pricing-options-row" data-option="language" hidden role="row">
+                            <div role="cell" data-label="Aanvullende optie">Aanvullende taalversie</div>
+                            <div role="cell" data-label="Wat betekent dit?">Een extra versie van dezelfde animatie in een andere taal.</div>
+                            <div role="cell" data-label="Prijs"></div>
+                        </div>
+
+                        <div class="pricing-options-row" data-option="format" hidden role="row">
+                            <div role="cell" data-label="Aanvullende optie">Alternatief beeldformaat</div>
+                            <div role="cell" data-label="Wat betekent dit?">Een aangepaste versie voor bijvoorbeeld een verticaal scherm.</div>
+                            <div role="cell" data-label="Prijs"></div>
+                        </div>
+
+                        <div class="pricing-options-row" data-option="storyboard" hidden role="row">
+                            <div role="cell" data-label="Aanvullende optie">Uitgebreid storyboardtraject</div>
+                            <div role="cell" data-label="Wat betekent dit?">De scènes vooraf in detail uitwerken en samen beoordelen.</div>
+                            <div role="cell" data-label="Prijs"></div>
+                        </div>
+
+                        <div class="pricing-options-row" data-option="rights" hidden role="row">
+                            <div role="cell" data-label="Aanvullende optie">Aanvullende gebruiksrechten</div>
+                            <div role="cell" data-label="Wat betekent dit?">Gebruik buiten de afgesproken context. Neem vooraf contact op over de mogelijkheden.</div>
+                            <div role="cell" data-label="Prijs"></div>
+                        </div>
+
+                        <div class="pricing-options-row" data-option="visual" hidden role="row">
+                            <div role="cell" data-label="Aanvullende optie">Specifiek visueel maatwerk</div>
+                            <div role="cell" data-label="Wat betekent dit?">Bijvoorbeeld een eigen illustratiestijl, huisstijl of nauwkeurig nagemaakte omgeving.</div>
+                            <div role="cell" data-label="Prijs"></div>
+                        </div>
                     </div>
 
-                    <p class="pricing-options-note">Grotere of complexere trajecten kunnen in overleg worden uitgebreid met aanvullende opties of maatwerk. Voor spoedopdrachten geldt een meerprijs; de hoogte daarvan stemmen we vooraf samen af.</p>
+                    <p class="pricing-options-note">Ik bespreek de kosten van extra werk vooraf met je. Onderdelen die al in je animatie of een andere optie zijn inbegrepen, betaal je maar één keer.</p>
 
                 </div>
             </details>
         </section>
     </main>
 
+    <script src="tarieven-config.js"></script>
+    <script src="tarieven.js"></script>
     <script>
         const siteHeader = document.querySelector(".site-header");
         const menuButton = document.querySelector(".menu-button");
@@ -454,8 +506,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         const routePanels = document.querySelectorAll("[data-route-panel]");
         const routeIntros = document.querySelectorAll("[data-route-intro]");
         const routeAfterChoice = document.querySelectorAll("[data-route-after-choice]");
-        const businessOnly = document.querySelectorAll("[data-business-only]");
-        const personalOnly = document.querySelectorAll("[data-personal-only]");
         const routeOptionsGroup = document.querySelector(".route-options");
         const pricingRouteNames = ["personal", "sponsor", "business"];
         const pricingRouteHashes = {
@@ -487,13 +537,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 element.hidden = element.hasAttribute("data-route-options-section") && nextRoute === "sponsor";
             });
 
-            businessOnly.forEach((element) => {
-                element.hidden = nextRoute !== "business";
-            });
-
-            personalOnly.forEach((element) => {
-                element.hidden = nextRoute !== "personal";
-            });
+            if (typeof mapPricing !== "undefined") mapPricing.selectRoute(nextRoute);
 
             routeOptionsGroup?.classList.add("has-choice");
             routeOptionsGroup?.classList.toggle("is-business", nextRoute === "business");
@@ -728,6 +772,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             }
 
             pricingOptions.open = true;
+            pricingOptionsInner.inert = !isOpen;
             pricingOptions.classList.toggle("is-open", isOpen);
             pricingOptionsSummary.setAttribute("aria-expanded", String(isOpen));
         }

@@ -3,3 +3,9 @@
 
 /assets/banner-v1/*
   Cache-Control: public, max-age=31536000, immutable
+
+/tarieven-config.js
+  Cache-Control: public, max-age=0, must-revalidate
+
+/tarieven.js
+  Cache-Control: public, max-age=0, must-revalidate

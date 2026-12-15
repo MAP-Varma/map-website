@@ -57,6 +57,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </header>
 
     <main class="legal-page">
+        <p data-pricing-fallback>Kun je de tarieven niet zien? <a href="contact.html">Vraag de actuele tarieven aan.</a></p>
         <section class="legal-hero sponsor-hero">
             <div class="sponsor-hero-copy">
                 <p class="section-label">Sponsorplek</p>
@@ -99,9 +100,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <article class="sponsor-info-panel">
                         <div class="sponsor-info-panel-header">
                             <h3>Open sponsorplek anoniem</h3>
-                            <p class="sponsor-info-price">
-                                <span>€371 excl. btw</span>
-                                <span class="sponsor-price-including">€449 incl. btw</span>
+                            <p class="sponsor-info-price" data-sponsor="anonymous">
+                                <span data-net></span>
+                                <span class="sponsor-price-including" data-gross></span>
                             </p>
                         </div>
                         <dl class="sponsor-info-list">
@@ -127,9 +128,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <article class="sponsor-info-panel">
                         <div class="sponsor-info-panel-header">
                             <h3>Open sponsorplek met naamvermelding</h3>
-                            <p class="sponsor-info-price">
-                                <span>€412 excl. btw</span>
-                                <span class="sponsor-price-including">€499 incl. btw</span>
+                            <p class="sponsor-info-price" data-sponsor="named">
+                                <span data-net></span>
+                                <span class="sponsor-price-including" data-gross></span>
                             </p>
                         </div>
                         <dl class="sponsor-info-list">
@@ -156,9 +157,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <article class="sponsor-info-panel sponsor-info-panel-targeted">
                         <div class="sponsor-info-panel-header">
                             <h3>Gerichte sponsorplek</h3>
-                            <p class="sponsor-info-price">
-                                <span>€599 excl. btw</span>
-                                <span class="sponsor-price-including">€725 incl. btw</span>
+                            <p class="sponsor-info-price" data-sponsor="targeted">
+                                <span data-net></span>
+                                <span class="sponsor-price-including" data-gross></span>
                             </p>
                         </div>
                         <dl class="sponsor-info-list">
@@ -190,6 +191,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </section>
     </main>
 
+    <script src="tarieven-config.js"></script>
+    <script src="tarieven.js"></script>
     <script>
         const siteHeader = document.querySelector(".site-header");
         const menuButton = document.querySelector(".menu-button");
